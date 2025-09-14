@@ -1,0 +1,109 @@
+// CompanyInfo Block - Pixel Perfect from Figma
+.companyInfoCard {
+  width: 280px;
+  background: #ffffff;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin: 20px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.content {
+  padding: 20px;
+}
+
+.companyHeader {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 20px;
+}
+
+.logoContainer {
+  width: 48px;
+  height: 48px;
+  border-radius: 8px;
+  overflow: hidden;
+  background: #f8fafc;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.logo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.companyName {
+  font-size: 18px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.section {
+  margin-bottom: 16px;
+  
+  &:last-child {
+    margin-bottom: 0;
+  }
+}
+
+.sectionLabel {
+  font-size: 12px;
+  font-weight: 500;
+  color: #6b7280;
+  margin-bottom: 4px;
+  display: block;
+}
+
+.sectionValue {
+  font-size: 14px;
+  color: #374151;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.inlineSection {
+  display: flex;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.inlineItem {
+  flex: 1;
+  min-width: 120px;
+}
+
+.badge {
+  display: inline-block;
+  background: #eff6ff;
+  color: #1e40af;
+  font-size: 12px;
+  font-weight: 500;
+  padding: 4px 8px;
+  border-radius: 4px;
+  border: 1px solid #bfdbfe;
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .companyInfoCard {
+    width: 100%;
+    max-width: 320px;
+  }
+  
+  .inlineSection {
+    flex-direction: column;
+    gap: 12px;
+  }
+  
+  .inlineItem {
+    min-width: auto;
+  }
+}

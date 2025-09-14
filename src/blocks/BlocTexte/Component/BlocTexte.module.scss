@@ -1,0 +1,23 @@
+// Bloc Texte Block - Pixel Perfect from Figma
+.blocTexteCard {
+  margin: 20px 0;
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+}
+
+.content {
+  padding: 0;
+}
+
+.richText {
+  .paragraph {
+    font-size: 14px;
+    color: #374151;
+    line-height: 1.6;
+    margin: 0 0 16px 0;
+    text-align: justify;
+    
+    &:last-child {
+      margin-bottom: 0;
+    }
+  }
+}

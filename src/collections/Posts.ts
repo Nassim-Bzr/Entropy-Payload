@@ -1,4 +1,16 @@
 import type { CollectionConfig } from "payload";
+import { 
+  CompanyInfo, 
+  CitationClient, 
+  H2Block,
+  H3Block, 
+  BlocTexte, 
+  InputRecherche, 
+  ButtonCTA, 
+  ContainerImage,
+  LiBlock,
+  BulletList
+} from "@/blocks";
 
 export const Posts: CollectionConfig = {
 	slug: "posts",
@@ -69,6 +81,22 @@ export const Posts: CollectionConfig = {
 			name: "publishedAt",
 			label: "Date de publication",
 			type: "date",
+		},
+		{
+			name: "layout",
+			type: "blocks",
+			blocks: [
+				CompanyInfo,
+				CitationClient,
+				H2Block,
+				H3Block,
+				BlocTexte,
+				InputRecherche,
+				ButtonCTA,
+				ContainerImage,
+				LiBlock,
+				BulletList
+			],
 		},
 	],
 	hooks: {

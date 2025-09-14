@@ -1,0 +1,1 @@
+export { BlocTexteComponent } from './BlocTexte'

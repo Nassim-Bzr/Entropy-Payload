@@ -1,0 +1,1 @@
+export { CompanyInfoComponent } from './CompanyInfo'

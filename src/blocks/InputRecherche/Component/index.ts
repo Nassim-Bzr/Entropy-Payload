@@ -1,0 +1,1 @@
+export { InputRechercheComponent } from './InputRecherche'

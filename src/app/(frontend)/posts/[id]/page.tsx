@@ -3,6 +3,18 @@ import Link from "next/link";
 import './post.css';
 import { getPayload } from "payload";
 import config from "@/payload.config";
+import { 
+  CompanyInfoComponent,
+  CitationClientComponent,
+  H2BlockComponent,
+  H3BlockComponent,
+  BlocTexteComponent,
+  InputRechercheComponent,
+  ButtonCTAComponent,
+  ContainerImageComponent,
+  LiBlockComponent,
+  BulletListComponent
+} from "@/blocks";
 
 type Post = {
   id: number;
@@ -23,6 +35,7 @@ type Post = {
     alt?: string;
   };
   createdAt: string;
+  layout?: Array<any>;
 };
 
 async function getPost(id: string): Promise<Post | null> {
@@ -112,6 +125,34 @@ export default async function PostPage({ params }: { params: Promise<{ id: strin
             />
           </div>
         )}
+
+        {/* Rendu dynamique des blocks */}
+        {post.layout?.map((block, idx) => {
+          switch (block.blockType) {
+            case "companyInfo":
+              return <CompanyInfoComponent key={idx} {...block} />;
+            case "citationClient":
+              return <CitationClientComponent key={idx} {...block} />;
+            case "h2Block":
+              return <H2BlockComponent key={idx} {...block} />;
+            case "h3Block":
+              return <H3BlockComponent key={idx} {...block} />;
+            case "blocTexte":
+              return <BlocTexteComponent key={idx} {...block} />;
+            case "inputRecherche":
+              return <InputRechercheComponent key={idx} {...block} />;
+            case "buttonCTA":
+              return <ButtonCTAComponent key={idx} {...block} />;
+            case "containerImage":
+              return <ContainerImageComponent key={idx} {...block} />;
+            case "liBlock":
+              return <LiBlockComponent key={idx} {...block} />;
+            case "bulletList":
+              return <BulletListComponent key={idx} {...block} />;
+            default:
+              return null;
+          }
+        })}
 
         <div className="post-content">
           {post.content?.root?.children?.map((block, idx) =>
